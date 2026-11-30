@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#142b23">
+  <meta name="theme-color" content="#fcfaf4">
   <meta name="description" content="先抽系别，再为这个系别中的一只精灵抽取今天的徽章挑战。">
   <title>今天给哪只精灵打徽章？</title>
   <link rel="stylesheet" href="./styles.css">
@@ -25,7 +25,7 @@
       <section class="copy" id="home-copy">
         <h1>今天给哪只<br><em>精灵打徽章？</em></h1>
         <p>先抽一个系别，再从这个系别里抽一只精灵。</p>
-        <button class="button primary" id="start" type="button"><span aria-hidden="true">✦</span> 开始抽选</button>
+        <button class="button primary" id="start" type="button">开始抽选</button>
         <p class="counts"><strong>18</strong> 个系别 <span aria-hidden="true">·</span> <strong>205</strong> 个家族</p>
       </section>
 
@@ -38,15 +38,10 @@
 
       <section class="arena" id="arena" aria-label="抽选转盘">
         <div class="plate">
-          <div class="orbit" aria-hidden="true"></div>
-          <span class="orbit-mark north" aria-hidden="true">✦</span>
-          <span class="orbit-mark east" aria-hidden="true">✧</span>
-          <span class="orbit-mark west" aria-hidden="true">✧</span>
-          <span class="orbit-mark south" aria-hidden="true">✦</span>
           <div class="wheel" id="wheel">
-            <canvas id="face" aria-hidden="true"></canvas>
+            <div class="wheel-face"><canvas id="face" aria-hidden="true"></canvas></div>
             <span class="pointer" aria-hidden="true"></span>
-            <div class="hub home-hub" id="home-hub" aria-hidden="true">✦</div>
+            <div class="hub home-hub" id="home-hub" aria-hidden="true"><span class="cloud-face"></span></div>
             <button class="hub spin" id="spin" type="button" aria-label="转动转盘" hidden>转</button>
           </div>
         </div>
